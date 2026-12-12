@@ -16,12 +16,16 @@ Wilayah mana yang paling tertinggal, dan apakah IPM tinggi selalu berarti kemisk
 3. Sukoharjo memiliki IPM tinggi dan kemiskinan rendah (6,83%). Sebaliknya, Sragen dan Klaten memiliki kemiskinan sekitar 11% pada IPM 77-79, lebih tinggi dari wilayah Solo Raya lain dengan IPM serupa.
 4. Bantul memiliki IPM tinggi (84,02) tetapi kemiskinan 11,54%, menunjukkan kemungkinan ketimpangan di dalam wilayah.
 
+![Peta IPM dan kemiskinan](outputs/figures/peta_ipm_miskin.png)
+
 ## Struktur
 - `notebooks/01_data_prep.ipynb`: pembacaan dan penggabungan data BPS
 - `notebooks/02_eda_visualisasi.ipynb`: scatter plot dan grafik peringkat
+- `notebooks/03_peta.ipynb`: peta choropleth
 
 ## Keterbatasan
 Hanya 12 wilayah, jadi korelasi bukan bukti sebab-akibat. Tahun data berbeda (IPM 2026, kemiskinan 2025).
 
 ## Sumber
-Badan Pusat Statistik (bps.go.id)
+- Badan Pusat Statistik (bps.go.id)
+- Batas wilayah: GADM v4.0 (gadm.org), tidak disertakan di repo
